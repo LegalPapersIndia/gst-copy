@@ -144,7 +144,7 @@
 //           <div className="flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center items-center max-w-xl mx-auto mb-8">
 //             <div className="flex items-center gap-3 text-slate-700">
 //               <FaPhoneAlt className="text-orange-600" />
-//               <span className="font-medium">+91 9211037448</span>
+//               <span className="font-medium">+91 9315247392</span>
 //             </div>
 //             <div className="flex items-center gap-3 text-slate-700">
 //               <FaEnvelope className="text-orange-600" />
@@ -581,14 +581,14 @@ export default function GSTAboutUsPage() {
 
                 <div className="mt-8 grid gap-4 md:grid-cols-2 max-w-3xl mx-auto">
                   <a
-                    href="tel:+919211037448"
+                    href="tel:+919315247392"
                     className="group flex flex-col items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-navy-200 hover:shadow-md"
                   >
                     <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-navy-50 text-navy-700 ring-1 ring-navy-100 transition-transform duration-300 group-hover:scale-110">
                       <FaPhoneAlt aria-hidden="true" />
                     </span>
                     <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Call Us</span>
-                    <span className="font-semibold text-navy-900">+91 9211037448</span>
+                    <span className="font-semibold text-navy-900">+91 9315247392</span>
                   </a>
 
                   <a

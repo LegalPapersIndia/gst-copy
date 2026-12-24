@@ -101,7 +101,7 @@
 
 //               <p className="flex items-center gap-3 break-all">
 //                 <FaPhoneAlt className="shrink-0 text-orange-500 text-base" />
-//                 +91-9211037448
+//                 +91-9315247392
 //               </p>
 //             </div>
 //           </div>
@@ -165,7 +165,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { FaArrowUp, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
 
 import Logo from "../../Assest/Logo.png";   
-import makeInIndia from "../../Assest/india.png";
+// import makeInIndia from "../../Assest/india.png";
 
 export default function MainFooter() {
   const navigate = useNavigate();
@@ -262,7 +262,7 @@ export default function MainFooter() {
 
               <p className="flex items-center gap-3 break-all">
                 <FaPhoneAlt className="shrink-0 text-orange-500 text-base" />
-                +91-9211037448
+                +91-9315247392
               </p>
             </div>
           </div>
@@ -275,13 +275,13 @@ export default function MainFooter() {
 
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-4">
               {/* Make in India image mein background light hai, isliye white card */}
-              <div className="rounded-xl bg-white p-3 shadow-sm">
+              {/* <div className="rounded-xl bg-white p-3 shadow-sm">
                 <img
                   src={makeInIndia}
                   alt="Make in India"
                   className="h-16 sm:h-20 w-auto object-contain"
                 />
-              </div>
+              </div> */}
 
               <div className="rounded-xl bg-white p-3 shadow-sm">
                 <img

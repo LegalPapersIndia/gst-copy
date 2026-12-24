@@ -155,7 +155,7 @@ export default function GSTPolicyPage() {
             <div className="bg-navy-50 p-5 rounded-lg border border-navy-100">
               <p className="font-medium text-slate-800">
                 Email: <strong>info@gstindia-registration.org</strong><br />
-                Phone: <strong>+91-9211037448</strong>
+                Phone: <strong>+91-9315247392</strong>
               </p>
             </div>
           </section>

@@ -30,7 +30,7 @@ export default function ContactPage() {
               Phone
             </h3>
             <p className="text-center text-slate-800 text-base md:text-lg font-semibold">
-              +91 9211037448
+              +91 9315247392
             </p>
             <p className="text-center text-sm text-slate-500 mt-2">
               Available 10 AM – 6 PM (Monday to Saturday)

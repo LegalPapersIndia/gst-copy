@@ -113,7 +113,7 @@ export default function RefundPolicyPage() {
             <ol className="list-decimal pl-6 space-y-3 text-slate-700 marker:font-semibold marker:text-orange-600">
               <li>
                 Contact us via email at <strong>info@gstindia-registration.org</strong> or call 
-                <strong> +91-9211037448</strong>.
+                <strong> +91-9315247392</strong>.
               </li>
 
               <li>

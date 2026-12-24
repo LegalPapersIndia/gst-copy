@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom';
 import { FaEnvelope, FaPhoneAlt } from 'react-icons/fa';
 import Logo from "../../Assest/Logo.png";
-import Swach from "../../Assest/india.png";
+// import Swach from "../../Assest/india.png";
 
 const NOTICE_TEXT =
   "NEW GST REGISTRATION, MODIFICATION AND UPDATE SUPPORT FOR PROPRIETORS, PARTNERSHIP FIRMS AND COMPANIES. THIS IS A PRIVATE CONSULTANCY PORTAL. PORTAL FEES ARE CONSULTANCY CHARGES AND NOT GOVERNMENT FEES.";
@@ -22,11 +22,11 @@ export default function HeaderTop({ handleScroll }) {
               info@gstindia-registration.org
             </a>
             <a
-              href="tel:+919211037448"
+              href="tel:+919315247392"
               className="flex items-center gap-2 hover:text-white transition-colors"
             >
               <FaPhoneAlt className="text-orange-400 text-[12px]" />
-              +91-9211037448
+              +91-9315247392
             </a>
           </div>
 
@@ -95,13 +95,13 @@ export default function HeaderTop({ handleScroll }) {
             </Link>
 
             {/* Swachh Bharat - mobile par hidden */}
-            <div className="hidden md:block shrink-0">
+            {/* <div className="hidden md:block shrink-0">
               <img
                 src={Swach}
                 alt="Swachh Bharat"
                 className="h-14 lg:h-20 w-auto object-contain"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
